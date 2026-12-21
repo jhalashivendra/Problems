@@ -1,6 +1,6 @@
 # Computer vision experiments
 
-Two Python scripts explore shape classification and face matching with OpenCV. Both read local images. The shape detector is the easiest place to start because you can generate its input in a few lines.
+One script finds shapes in a picture. The other compares a face with a collection of labeled photos. Both use images on your computer. The example below creates a square and a circle so you can try the shape detector without a photo.
 
 ## Setup
 
